@@ -1,11 +1,11 @@
 # MobiPay Fraud Detection and Risk Assessment
 
-A four-page Power BI report that monitors mobile money fraud, explores what is linked to it, and ranks cases for investigators.
+A four page Power BI report that monitors mobile money fraud, explores what is linked to it, and ranks cases for investigators.
 
 **University group project** (BIPJ702 Business Intelligence Project, Durban University of Technology, 2026).
-**My role (Ntwenhle Qwabe):** data preparation and Power Query transformation.
+**My role (Ntwenhle Qwabe):** Group leader, data preparation and Power Query transformation.
 
-> The data is **synthetic** (PaySim-style) and heavily enriched with fraud. The findings show patterns in this sample, not real-world fraud rates.
+> The data is **synthetic** (PaySim-style) and heavily enriched with fraud. The findings show patterns in this sample, not real world fraud rates.
 
 ## Business question
 Where does fraud concentrate, and which cases should a fraud team investigate first?
